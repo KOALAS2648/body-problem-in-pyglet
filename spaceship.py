@@ -19,7 +19,7 @@ class Spaceship(shapes.Circle):
     def move(self, screen, other):
         self.wrap(screen=screen)
         otherx, othery = other.x, other.y
-        deltax =other.x - self.x
+        deltax =otherx - self.x
         deltay = self.y - othery
         angle = math.atan2(deltay, deltax)
         force = self.get_force(screen, other)
